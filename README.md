@@ -32,7 +32,7 @@ The assessment identifies configuration weaknesses, such as:
 These findings are then reviewed and corrected.
 
 CIS: Secure Configuration - SC Dashboard | Tenable®
-
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/3e8cef91-c603-43ac-b2c2-11590273ef9b"/>
 [tenable.com](<https://www.tenable.com/sc-dashboards/cis-secure-configuration?utm_source=chatgpt.com>)
 
 A typical STIG remediation process looks like this:
